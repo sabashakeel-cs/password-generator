@@ -1,0 +1,39 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+    margin: 0;
+    gap: 10px;    
+
+}
+.container{
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background-color: #faebd7;
+    text-align: center;   
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px; 
+}
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  background: #f1d7a6;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background: oldlace ;
+}
+#resetBtn {
+  background: #f08080;
+  margin-top: 2px;
+  margin-left: 22px;
+}
+
+#resetBtn:hover {
+  background: #ff9999;
+}
